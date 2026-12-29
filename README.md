@@ -1,5 +1,7 @@
 # dsh-plugin-chat-export
 
+> **DSH 兼容性：** v0.2.1 适配 DSH **0.4.0-rc.1**（`engines.dsh: ">=0.4.0-rc.1 <0.5.0-0"`）；仅元数据/文档/打包清单改动，运行时代码无改动。同时修正 `files` 清单（补 `lib/adapters/*.mjs`，否则 npm/pnpm 打包会漏掉两个 adapter 模块导致导入失败）；已在隔离沙盒的 0.4.0-rc.1 靶子实测激活/工具注册/设置只读面板（未导入导出、未访问 WhatsApp/Telegram 或真实会话）。
+
 给 DeepSeek Harness 用的群聊导出插件：**按白名单读取即时消息**，归一化落盘，并用本地模型生成摘要。
 目前支持 **Telegram**（向服务器拉取）和 **WhatsApp**（导入官方导出文件 / 从 WhatsApp Web 抓取）。
 

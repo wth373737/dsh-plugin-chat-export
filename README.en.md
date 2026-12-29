@@ -2,6 +2,8 @@
 
 **English** | [简体中文](README.md)
 
+> **DSH compatibility:** v0.2.1 adapts to DSH **0.4.0-rc.1** (`engines.dsh: ">=0.4.0-rc.1 <0.5.0-0"`); metadata/docs/packaging manifest only, runtime code unchanged. Also fixes the `files` list (adds `lib/adapters/*.mjs`; without it npm/pnpm packing omits the two adapter modules and import fails). Verified in an isolated sandboxed 0.4.0-rc.1 probe (activation, tool registration, read-only settings panel render; no import/export, WhatsApp/Telegram or real session access).
+
 Group-chat export for DeepSeek Harness: read instant messages through an allowlist, normalise them to disk, and digest them with a local model. Telegram (fetched from the server) and WhatsApp (official export files, or WhatsApp Web) are supported.
 
 Three rules the code follows:

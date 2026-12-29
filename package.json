@@ -1,7 +1,10 @@
 {
   "name": "dsh-plugin-chat-export",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "type": "module",
+  "engines": {
+    "dsh": ">=0.4.0-rc.1 <0.5.0-0"
+  },
   "description": "Group-chat export for DeepSeek Harness: a per-chat allowlist gate, Telegram fetch and WhatsApp import, and local-model digests that keep verbatim quotes separate from generated summaries.",
   "keywords": [
     "dsh-plugin",
@@ -34,6 +37,7 @@
     "index.js",
     "client.js",
     "lib/*.js",
+    "lib/adapters/*.mjs",
     "bridge/tg_bridge.py",
     "cordis.patch.yml",
     "locale/*.json",
